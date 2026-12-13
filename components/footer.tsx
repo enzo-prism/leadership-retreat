@@ -1,3 +1,4 @@
+import PrismSignature from "./PrismSignature"
 import Link from "next/link"
 
 import { LogoMark } from "@/components/logo-mark"
@@ -62,6 +63,7 @@ export function Footer() {
         <div className="pt-8 border-t border-border text-center text-sm text-muted-foreground">
           <p>© 2026 Leadership Retreat. All rights reserved.</p>
         </div>
+        <PrismSignature />
       </div>
     </footer>
   )
